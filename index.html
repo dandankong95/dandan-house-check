@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>자취방 이사·전월세 사기 체크 & 복비 계산기 | 단단콩</title>
+<meta name="description" content="보증금·월세만 넣으면 법정 상한 기준 복비(중개보수)가 바로 나와요. 전월세 사기 예방 체크리스트 52개, 계약서 특약 5종, 방 보기 현장 체크, 이사 준비 리포트 카드까지. 무료·회원가입 없음.">
+<meta name="keywords" content="복비 계산기,중개보수 계산기,부동산 중개수수료,월세 복비,반전세 환산보증금,전세사기 예방,전월세 계약 체크리스트,등기부등본,확정일자,전입신고,HUG 전세보증금반환보증,자취방 구하기,이사 준비">
+<meta name="author" content="단단콩">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dandankong95.github.io/dandan-house-check/">
+
+<!-- 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="단단콩의 자취방 도구">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="복비 얼마인지, 계약 전에 봐야 할 것까지 한 번에">
+<meta property="og:description" content="보증금·월세만 넣으면 법정 상한 복비가 바로. 전세사기 체크 52개 + 계약서 특약 5종 + 방 보기 체크 + 이사 준비 카드.">
+<meta property="og:url" content="https://dandankong95.github.io/dandan-house-check/">
+<meta property="og:image" content="https://dandankong95.github.io/dandan-house-check/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="자취방 이사·전월세 사기 체크 & 복비 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="복비 얼마인지, 계약 전에 봐야 할 것까지 한 번에">
+<meta name="twitter:description" content="복비 상한 계산 + 전세사기 체크 52개 + 계약서 특약 5종 + 이사 준비 카드. 무료.">
+<meta name="twitter:image" content="https://dandankong95.github.io/dandan-house-check/og.png">
+
+<meta name="theme-color" content="#FAF6EF">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="자취방 체크">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+<!-- 애드센스 승인 후 주석을 풀고 ca-pub-번호를 넣으면 됩니다
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "자취방 이사·전월세 사기 체크 & 복비 계산기",
+  "url": "https://dandankong95.github.io/dandan-house-check/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "법정 상한 기준 중개보수(복비) 계산과 전월세 사기 예방 체크리스트, 계약서 특약, 방 보기·이사 준비 도구를 담은 무료 미니 웹앱",
+  "author": { "@type": "Person", "name": "단단콩" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+
+<style>
+:root{
+  --cream:#FAF6EF;
+  --paper:#FFFFFF;
+  --sage-1:#EDF5EE;
+  --sage-2:#D9EADF;
+  --sage:#6CAE8A;
+  --sage-d:#3C7A5B;
+  --sage-dd:#2C6046;
+  --clay:#EEB08A;
+  --clay-d:#C4763F;
+  --lav-1:#F3EDFF;
+  --lav:#8B6FE8;
+  --gold:#E4C07E;
+  --rose:#F0A6B4;
+  --ink:#3B4A41;
+  --ink-2:#5F7167;
+  --sub:#8A9A90;
+  --faint:#B9C6BD;
+  --line:rgba(60,74,65,.10);
+  --line-2:rgba(60,74,65,.18);
+  --shadow:0 10px 30px rgba(60,74,65,.08);
+  --r:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Gowun Dodum',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  font-size:15px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:40px;
+}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+.hidden{display:none !important}
+button{font-family:inherit}
+
+/* ── 상단 ── */
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 2px 6px}
+.brand{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--sub);letter-spacing:.02em}
+.brand b{color:var(--sage-dd);font-weight:400}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--sage);display:inline-block}
+
+/* ── 히어로 ── */
+.hero{
+  margin-top:10px;padding:26px 22px 24px;border-radius:26px;
+  background:linear-gradient(160deg,#F1F9F2 0%,#FDF7EE 55%,#F4F1FB 100%);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.hero:after{
+  content:"";position:absolute;right:-46px;top:-46px;width:160px;height:160px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(238,176,138,.5),rgba(238,176,138,0) 70%);
+}
+.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--sage-d);margin:0 0 8px}
+.hero h1{font-family:'Gowun Batang',serif;font-weight:700;font-size:25px;line-height:1.38;margin:0 0 10px;color:var(--sage-dd);letter-spacing:-.01em}
+.hero p{margin:0;font-size:14px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chip{font-size:12px;padding:5px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.chip b{color:var(--sage-d);font-weight:400}
+
+/* ── 탭 ── */
+.tabs{display:flex;gap:5px;margin:18px 0 14px;background:#fff;border:1px solid var(--line);padding:5px;border-radius:999px;box-shadow:var(--shadow)}
+.tab{flex:1;border:0;background:transparent;padding:11px 4px;border-radius:999px;font-family:inherit;font-size:13.5px;color:var(--sub);cursor:pointer;transition:.18s}
+.tab[aria-selected="true"]{background:var(--sage-dd);color:#fff;box-shadow:0 4px 14px rgba(44,96,70,.24)}
+
+/* ── 카드 ── */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
+.card h2{font-family:'Gowun Batang',serif;font-size:18px;margin:0 0 4px;color:var(--sage-dd);font-weight:700}
+.card .lead{margin:0 0 18px;font-size:13px;color:var(--sub)}
+.card > h2 + .lead{margin-bottom:16px}
+
+/* ── 폼 ── */
+.f{margin-bottom:18px}
+.f:last-of-type{margin-bottom:8px}
+.f label{display:block;font-size:13.5px;color:var(--ink);margin-bottom:8px}
+.f label small{color:var(--faint);font-size:12px;margin-left:4px}
+.inline{display:flex;align-items:center;gap:8px}
+.inp,select.inp{
+  width:100%;border:1px solid var(--line-2);background:#FFFDFA;border-radius:12px;
+  padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink);outline:none;
+  transition:.16s;appearance:none;
+}
+.inp:focus{border-color:var(--sage);background:#fff;box-shadow:0 0 0 3px rgba(108,174,138,.16)}
+.inp::placeholder{color:var(--faint)}
+.unit{font-size:13px;color:var(--sub);white-space:nowrap}
+.seg{display:flex;flex-wrap:wrap;gap:7px}
+.seg button{
+  border:1px solid var(--line-2);background:#FFFDFA;color:var(--ink-2);
+  padding:9px 13px;border-radius:11px;font-family:inherit;font-size:13.5px;cursor:pointer;transition:.16s;
+}
+.seg button:hover{border-color:var(--sage)}
+.seg button[aria-pressed="true"]{background:var(--sage-1);border-color:var(--sage);color:var(--sage-d)}
+.hint{font-size:12px;color:var(--faint);margin-top:6px;line-height:1.55}
+
+/* ── 버튼 ── */
+.btn{
+  display:block;width:100%;border:0;border-radius:14px;padding:15px;font-family:inherit;
+  font-size:15.5px;cursor:pointer;transition:.18s;text-align:center;text-decoration:none;
+}
+.btn.primary{background:var(--sage-dd);color:#fff;box-shadow:0 8px 22px rgba(44,96,70,.22)}
+.btn.primary:active{transform:translateY(1px)}
+.btn.mint{background:var(--sage);color:#fff;box-shadow:0 8px 22px rgba(108,174,138,.3)}
+.btn.ghost{background:#fff;border:1px solid var(--line-2);color:var(--ink-2)}
+.btn-row{display:flex;gap:8px;margin-top:10px}
+.btn-row .btn{font-size:14px;padding:12px}
+
+/* ── 결과 ── */
+.summary{
+  background:linear-gradient(150deg,#F0F8F1,#FBF6EE);
+  border:1px solid rgba(108,174,138,.3);border-radius:var(--r);padding:18px 18px 16px;margin-bottom:14px;
+}
+.summary .eb{font-size:11.5px;letter-spacing:.08em;color:var(--sage-d);margin:0 0 6px}
+.summary .big{font-family:'Gowun Batang',serif;font-size:33px;color:var(--sage-dd);line-height:1.1;word-break:keep-all}
+.summary .big small{font-size:15px;color:var(--ink-2);font-family:'Gowun Dodum',sans-serif;margin-left:2px}
+.summary p.sub{margin:7px 0 0;font-size:12.5px;color:var(--ink-2);line-height:1.6}
+
+.result-box{background:#FCFAF6;border-radius:14px;padding:13px 16px}
+.result-box .line{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:5px 0;color:var(--ink-2)}
+.result-box .line span:first-child{color:var(--sub)}
+.result-box .line b{font-weight:400;color:var(--ink);text-align:right;white-space:nowrap}
+.result-box .line.total{border-top:1px dashed var(--line-2);margin-top:6px;padding-top:10px;font-size:14.5px}
+.result-box .line.total b{color:var(--sage-dd);font-size:18px}
+.verdict{margin-top:11px;font-size:13px;color:var(--sage-d);background:var(--sage-1);border-radius:10px;padding:10px 12px;line-height:1.55}
+.verdict.warn{color:#9A6A22;background:#FDF4E4}
+.verdict.bad{color:#A8452F;background:#FBEAE4}
+.verdict b{font-weight:400}
+.tips{margin-top:14px;border-top:1px dashed var(--line-2);padding-top:12px}
+.tips p{margin:0 0 7px;font-size:12.5px;color:var(--sub);line-height:1.65}
+.tips p:last-child{margin-bottom:0}
+.tips b{color:var(--ink-2);font-weight:400}
+
+/* ── 표 ── */
+.tablecard summary{
+  cursor:pointer;font-family:'Gowun Batang',serif;font-size:16.5px;color:var(--sage-dd);font-weight:700;
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.tablecard summary::-webkit-details-marker{display:none}
+.tablecard summary span{font-family:'Gowun Dodum',sans-serif;font-size:11px;color:var(--faint);font-weight:400}
+.tablecard summary:after{content:"▾";color:var(--faint);font-size:12px}
+.tablecard[open] summary:after{content:"▴"}
+.tw{margin-top:14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--sub);font-weight:400;font-size:11.5px;background:#FCFAF6}
+td:last-child,th:last-child{text-align:right}
+tr.grp td{background:var(--sage-1);color:var(--sage-d);font-size:11.5px;padding:6px}
+tr.on td{background:#FFF8EC;color:var(--sage-dd)}
+tr.on td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+
+/* ── 진행률 ── */
+.progcard .obar{height:10px;background:#F0F3EF;border-radius:999px;overflow:hidden;margin:8px 0 6px}
+.progcard .obar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sage),var(--sage-d));border-radius:999px;transition:.3s}
+.otxt{display:flex;justify-content:space-between;font-size:12.5px;color:var(--sub)}
+.otxt b{font-weight:400;color:var(--sage-d)}
+.miniprog{margin-top:12px}
+.mp{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--sub);margin-top:7px}
+.mp span:first-child{width:74px;flex:none;color:var(--ink-2)}
+.mp .bar{flex:1;height:7px;background:#F1F4F0;border-radius:999px;overflow:hidden}
+.mp .bar i{display:block;height:100%;background:var(--sage-2);border-radius:999px}
+.mp .bar i.done{background:var(--sage)}
+.mp em{font-style:normal;width:34px;text-align:right;flex:none}
+
+/* ── 체크리스트 ── */
+.stagehd{display:flex;align-items:center;gap:8px;margin:0 0 2px}
+.stagehd h3{font-family:'Gowun Batang',serif;font-size:17px;color:var(--sage-dd);margin:0;font-weight:700}
+.stagehd .no{font-size:11px;color:var(--sage-d);background:var(--sage-1);border-radius:8px;padding:2px 7px;margin-right:2px}
+.stagehd .cnt{margin-left:auto;font-size:12px;color:var(--sub)}
+.stagehd .cnt b{font-weight:400;color:var(--sage-d)}
+.sbar{height:6px;background:#F1F4F0;border-radius:999px;overflow:hidden;margin:8px 0 10px}
+.sbar i{display:block;height:100%;width:0;background:var(--sage);border-radius:999px;transition:.25s}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:11px 2px;border-bottom:1px dashed var(--line);cursor:pointer;position:relative}
+.chk:last-child{border-bottom:0;padding-bottom:2px}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .box{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--line-2);background:#fff;flex:none;margin-top:1px;position:relative;transition:.15s}
+.chk input:focus-visible + .box{box-shadow:0 0 0 3px rgba(108,174,138,.25)}
+.chk input:checked + .box{background:var(--sage);border-color:var(--sage)}
+.chk input:checked + .box:after{content:"";position:absolute;left:6.5px;top:2.5px;width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.chk .tx{flex:1;min-width:0}
+.chk .tx b{display:block;font-weight:400;font-size:14px;color:var(--ink);line-height:1.45;word-break:keep-all}
+.chk .tx em{display:block;font-style:normal;font-size:12.5px;color:var(--sub);line-height:1.55;margin-top:3px;word-break:keep-all}
+.chk input:checked ~ .tx b{color:var(--faint);text-decoration:line-through}
+.chk input:checked ~ .tx em{color:#CBD5CE}
+
+/* ── 특약 ── */
+.clause{background:#FCFAF6;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px}
+.clause .t{font-size:12.5px;color:var(--sage-d);margin:0 0 5px}
+.clause .c{font-size:12.8px;color:var(--ink-2);margin:0;line-height:1.68;word-break:keep-all}
+.clause .cpy{margin-top:9px;border:1px solid var(--line-2);background:#fff;color:var(--sub);font-size:11.5px;padding:6px 11px;border-radius:999px;cursor:pointer}
+.clause .cpy:active{background:var(--sage-1)}
+
+/* ── 타임라인 ── */
+.tl{position:relative;margin:0;padding:0 0 0 24px;list-style:none}
+.tl:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--sage-2)}
+.tl li{position:relative;margin-bottom:17px}
+.tl li:last-child{margin-bottom:2px}
+.tl li:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--sage)}
+.tl .d{display:inline-block;font-size:10.5px;letter-spacing:.03em;background:var(--sage-1);color:var(--sage-d);padding:2px 9px;border-radius:999px;margin-bottom:4px}
+.tl b{display:block;font-weight:400;font-size:14px;color:var(--ink)}
+.tl p{margin:2px 0 0;font-size:12.5px;color:var(--sub);line-height:1.6}
+
+/* ── 카드 만들기 ── */
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cardprev{margin-top:14px;text-align:center}
+.cardprev img{width:100%;max-width:360px;border-radius:16px;border:1px solid var(--line-2);box-shadow:0 12px 30px rgba(60,74,65,.12)}
+.cardprev .ph{font-size:12.5px;color:var(--faint);padding:28px 10px;border:1px dashed var(--line-2);border-radius:16px}
+
+/* ── 추천 ── */
+.reco-wrap{margin-top:22px}
+.reco-wrap h2{font-family:'Gowun Batang',serif;font-size:17px;color:var(--sage-dd);margin:0 0 10px;padding-left:4px}
+.reco{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:8px;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(60,74,65,.05)}
+.reco .ico{font-size:20px;align-self:flex-start;margin-top:2px}
+.reco .txt{flex:1;min-width:0}
+.reco .tag{display:block;font-size:11px;color:var(--sage-d);letter-spacing:.03em}
+.reco .t{display:block;font-size:14px;color:var(--sage-dd);margin:1px 0}
+.reco .d{display:block;font-size:12px;color:var(--faint)}
+.reco .arrow{color:var(--faint);font-size:15px}
+
+.disc{font-size:11.5px;color:var(--faint);line-height:1.7;margin:22px 4px 0}
+.foot{font-size:11.5px;color:var(--faint);text-align:center;margin:18px 0 0}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:rgba(44,96,70,.95);color:#fff;font-size:13px;padding:11px 18px;border-radius:999px;
+  transition:.25s;z-index:50;max-width:86vw;text-align:center;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:560px){
+  .hero h1{font-size:28px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand"><span class="dot"></span> 단단콩의 <b>자취방 도구</b></div>
+    <div class="brand">2026.12</div>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">자취 · 이사 준비</p>
+    <h1>복비부터 사기 체크까지,<br>이사 전에 한 번에</h1>
+    <p>보증금이랑 월세만 넣으면 법정 상한 복비가 바로 나와요. 계약 전에 봐야 할 것, 계약서에 넣을 특약, 방 볼 때 체크까지 한 페이지에 담았어요.</p>
+    <div class="chips">
+      <span class="chip">복비 <b>상한 계산</b></span>
+      <span class="chip">체크리스트 <b id="chipTotal">52</b>개</span>
+      <span class="chip">회원가입 <b>없음</b></span>
+      <span class="chip">입력값은 <b>내 폰에만</b></span>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="메뉴">
+    <button class="tab" role="tab" id="tab-fee" data-tab="fee" aria-selected="true" aria-controls="panel-fee">복비 계산</button>
+    <button class="tab" role="tab" id="tab-safe" data-tab="safe" aria-selected="false" aria-controls="panel-safe">사기 체크</button>
+    <button class="tab" role="tab" id="tab-move" data-tab="move" aria-selected="false" aria-controls="panel-move">이사 준비</button>
+  </div>
+
+  <!-- ══════════ 탭 1 · 복비 계산 ══════════ -->
+  <section id="panel-fee" role="tabpanel" aria-labelledby="tab-fee">
+
+    <div class="card">
+      <h2>중개보수(복비) 상한 계산</h2>
+      <p class="lead">2021.10.19 이후 계약한 주택 기준이에요. 실제 복비는 이 금액 이하에서 협의해 정해요.</p>
+
+      <div class="f">
+        <label>거래 유형</label>
+        <div class="seg" id="dealSeg">
+          <button type="button" data-deal="month" aria-pressed="true">월세 · 반전세</button>
+          <button type="button" data-deal="jeonse" aria-pressed="false">전세</button>
+          <button type="button" data-deal="sale" aria-pressed="false">매매</button>
+        </div>
+      </div>
+
+      <div class="f" id="grpDep">
+        <label for="dep" id="depLabel">보증금 <small>만원</small></label>
+        <div class="inline">
+          <input class="inp" id="dep" type="number" inputmode="numeric" min="0" step="10" value="1000" placeholder="예) 1000">
+          <span class="unit">만원</span>
+        </div>
+      </div>
+
+      <div class="f" id="grpRent">
+        <label for="rent">월세 <small>만원 · 반전세도 여기에</small></label>
+        <div class="inline">
+          <input class="inp" id="rent" type="number" inputmode="numeric" min="0" step="5" value="50" placeholder="예) 50">
+          <span class="unit">만원</span>
+        </div>
+        <p class="hint">월세가 있으면 보증금 + 월세×100을 환산보증금으로 봐요. 반전세도 똑같이 넣으면 돼요.</p>
+      </div>
+
+      <div class="f hidden" id="grpPrice">
+        <label for="price">매매가 <small>만원</small></label>
+        <div class="inline">
+          <input class="inp" id="price" type="number" inputmode="numeric" min="0" step="100" value="30000" placeholder="예) 30000">
+          <span class="unit">만원</span>
+        </div>
+      </div>
+
+      <div class="f">
+        <label>부가세</label>
+        <div class="seg" id="vatSeg">
+          <button type="button" data-vat="in" aria-pressed="true">포함</button>
+          <button type="button" data-vat="ex" aria-pressed="false">별도 +10%</button>
+        </div>
+        <p class="hint">상한요율은 부가세 별도 기준이에요. 일반과세 중개사무소는 10%를 더 받을 수 있어서, 실제 청구액은 '별도' 쪽에 가까워요.</p>
+      </div>
+    </div>
+
+    <div class="summary">
+      <p class="eb">예상 중개보수 · 한쪽(임차인) 기준 상한</p>
+      <div class="big" id="feeBig">-</div>
+      <p class="sub" id="feeBigSub">금액을 넣으면 바로 계산돼요.</p>
+    </div>
+
+    <div class="card">
+      <h2>계산 내역</h2>
+      <div class="result-box" id="feeLines"></div>
+      <div id="feeWarn"></div>
+      <div class="tips">
+        <p>· 중개보수는 임대인·임차인이 <b>각각</b> 협의해 부담해요. 위 금액은 한쪽 기준 상한이에요.</p>
+        <p>· <b>상한을 넘겨 받으면 불법</b>이에요. 중개대상물 확인·설명서의 산출 내역과 꼭 대조하세요.</p>
+        <p>· 상한은 최대치예요. 실제로는 이보다 낮게 협의하는 경우도 많아요.</p>
+      </div>
+      <p class="hint">이 계산기는 아파트·빌라·다가구·단독 등 <b>주택</b> 기준이에요. 주거용 오피스텔(전용 85㎡ 이하·부엌·욕실 갖춤)은 매매 0.5%·임대차 0.4% 이내, 상가·토지는 0.9% 이내 협의로 따로 계산해요.</p>
+    </div>
+
+    <details class="card tablecard" open>
+      <summary>주택 중개보수 상한요율표 <span>2021.10.19 시행</span></summary>
+      <div class="tw">
+        <table>
+          <thead><tr><th>거래금액</th><th>상한요율</th><th>한도액</th></tr></thead>
+          <tbody id="rateBody"></tbody>
+        </table>
+      </div>
+      <p class="hint">월세 거래금액 = 보증금 + (월세×100). 이 값이 5,000만원 미만이면 보증금 + (월세×70)으로 다시 계산해요. 지자체 조례로 상한요율을 더 낮게 정할 수 있어요.</p>
+    </details>
+
+  </section>
+
+  <!-- ══════════ 탭 2 · 사기 체크 ══════════ -->
+  <section id="panel-safe" role="tabpanel" aria-labelledby="tab-safe" class="hidden">
+
+    <div class="card progcard">
+      <h2>내 체크 현황</h2>
+      <p class="lead">계약 전 · 계약 당일 · 잔금·입주 · 방 보기 · 이사 준비를 합친 진행률이에요. 체크는 이 폰에만 저장돼요.</p>
+      <div class="obar"><i id="obar"></i></div>
+      <div class="otxt"><span>전체 체크</span><span><b id="otxt">0</b> / <span id="ototal">52</span></span></div>
+      <div class="miniprog" id="miniprog"></div>
+    </div>
+
+    <div class="card">
+      <div class="stagehd"><h3><span class="no">01</span>계약 전</h3><span class="cnt"><b id="cnt-before">0</b>/10</span></div>
+      <div class="sbar"><i id="bar-before"></i></div>
+      <p class="lead">등기부·건축물대장·시세로 위험한 집을 먼저 걸러요. 계약금 보내기 전이 마지막 기회예요.</p>
+      <div id="stage-before"></div>
+    </div>
+
+    <div class="card">
+      <div class="stagehd"><h3><span class="no">02</span>계약 당일</h3><span class="cnt"><b id="cnt-deal">0</b>/7</span></div>
+      <div class="sbar"><i id="bar-deal"></i></div>
+      <p class="lead">계약서에 못 박아 두지 않으면 나중에 말이 달라져요. 특약과 입금 계좌를 확인하세요.</p>
+      <div id="stage-deal"></div>
+    </div>
+
+    <div class="card">
+      <div class="stagehd"><h3><span class="no">03</span>잔금 · 입주</h3><span class="cnt"><b id="cnt-close">0</b>/8</span></div>
+      <div class="sbar"><i id="bar-close"></i></div>
+      <p class="lead">전입신고·확정일자·보증보험까지 끝내야 내 보증금이 지켜져요.</p>
+      <div id="stage-close"></div>
+    </div>
+
+    <div class="card">
+      <h2>계약서 특약 5종</h2>
+      <p class="lead">그대로 옮겨 적고 임대인 도장을 받으세요. 상황에 맞게 고쳐 쓰면 더 좋아요.</p>
+      <div id="clauseList"></div>
+      <button type="button" class="btn ghost" id="copyAll" style="margin-top:8px">특약 5종 전체 복사</button>
+      <p class="hint">특약은 임대인과 합의해야 효력이 있어요. 서명·날인 전에 문구를 함께 확인하고, 계약서 모든 페이지에 도장을 받아 두세요.</p>
+    </div>
+
+    <div class="card">
+      <h2>내 보증금, 안전할까?</h2>
+      <p class="lead">근저당과 선순위 보증금까지 더해 시세 대비 얼마나 차 있는지 계산해요. 깡통전세를 미리 걸러요.</p>
+      <div class="row2">
+        <div class="f"><label for="sPrice">시세 <small>만원</small></label>
+          <div class="inline"><input class="inp" id="sPrice" type="number" inputmode="numeric" min="0" step="100" placeholder="예) 15000"><span class="unit">만원</span></div></div>
+        <div class="f"><label for="sLoan">근저당 채권최고액 <small>만원</small></label>
+          <div class="inline"><input class="inp" id="sLoan" type="number" inputmode="numeric" min="0" step="100" placeholder="없으면 0"><span class="unit">만원</span></div></div>
+      </div>
+      <div class="row2">
+        <div class="f"><label for="sSenior">선순위 보증금 <small>만원</small></label>
+          <div class="inline"><input class="inp" id="sSenior" type="number" inputmode="numeric" min="0" step="100" placeholder="없으면 0"><span class="unit">만원</span></div></div>
+        <div class="f"><label for="sDep">내 보증금 <small>만원</small></label>
+          <div class="inline"><input class="inp" id="sDep" type="number" inputmode="numeric" min="0" step="100" placeholder="예) 3000"><span class="unit">만원</span></div></div>
+      </div>
+      <div class="result-box" id="safetyOut">
+        <div class="line"><span>시세를 넣으면 계산돼요</span><b>-</b></div>
+      </div>
+      <p class="hint">근저당 채권최고액은 보통 대출금의 120%예요. 등기부 을구에 적힌 금액을 그대로 넣으면 돼요. HUG 가입 한도는 '시세×90% − 선순위채권'이에요.</p>
+    </div>
+
+  </section>
+
+  <!-- ══════════ 탭 3 · 이사 준비 ══════════ -->
+  <section id="panel-move" role="tabpanel" aria-labelledby="tab-move" class="hidden">
+
+    <div class="card">
+      <div class="stagehd"><h3><span class="no">04</span>방 보기 현장 체크</h3><span class="cnt"><b id="cnt-room">0</b>/18</span></div>
+      <div class="sbar"><i id="bar-room"></i></div>
+      <p class="lead">사진만 보고 계약하면 놓치는 게 많아요. 직접 가서 이 18가지만 확인하세요.</p>
+      <div id="stage-room"></div>
+    </div>
+
+    <div class="card">
+      <h2>이사 D-day 타임라인</h2>
+      <p class="lead">D-30부터 입주 후까지, 순서대로 하면 안 빠져요.</p>
+      <ul class="tl">
+        <li><span class="d">D-30</span><b>예산과 후보 정하기</b><p>보증금 + 복비 + 이사비 + 첫 달 관리비까지 합쳐 예산을 잡고, 이사업체 견적을 2곳 이상 받아요.</p></li>
+        <li><span class="d">D-14</span><b>계약하고 날짜 확정</b><p>등기부·건축물대장을 확인하고 계약해요. 잔금일과 입주일을 정하고 인터넷·전기·가스를 미리 신청해요.</p></li>
+        <li><span class="d">D-7</span><b>이사업체·주소 정리</b><p>업체를 확정하고 짐을 버려요. 관리사무소에 입주 신고를 하고 주소 이전 서류를 준비해요.</p></li>
+        <li><span class="d">D-1</span><b>포장과 귀중품</b><p>냉장고를 비우고 세탁기 물을 빼요. 귀중품은 따로 챙기고 새 집 도어락 비번을 확인해요.</p></li>
+        <li><span class="d">D-day</span><b>잔금 · 전입신고 · 확정일자</b><p>잔금 전 등기부를 다시 떼고, 입금 후 열쇠를 받아요. 같은 날 전입신고와 확정일자를 끝내요.</p></li>
+        <li><span class="d">입주 후</span><b>보증보험과 생활 정리</b><p>HUG 보증보험을 신청하고, 우편물·자동이체·배송지 주소를 바꿔요. 하자 사진은 날짜와 함께 보관해요.</p></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="stagehd"><h3><span class="no">05</span>이사 준비 체크</h3><span class="cnt"><b id="cnt-move">0</b>/9</span></div>
+      <div class="sbar"><i id="bar-move"></i></div>
+      <p class="lead">이사 당일 정신없이 지나가니, 미리 체크해 두세요.</p>
+      <div id="stage-move"></div>
+    </div>
+
+    <div class="card">
+      <h2>이사 준비 리포트 카드</h2>
+      <p class="lead">내 체크 진행률과 예상 복비를 1080×1350 카드로 만들어 인스타·스레드에 올려요.</p>
+      <div class="f">
+        <label for="cNick">닉네임 <small>선택</small></label>
+        <input class="inp" id="cNick" type="text" maxlength="12" placeholder="예) 단단콩">
+      </div>
+      <div class="row2">
+        <div class="f"><label for="cDate">이사 예정일 <small>선택</small></label>
+          <input class="inp" id="cDate" type="date"></div>
+        <div class="f"><label for="cType">집 종류</label>
+          <select class="inp" id="cType">
+            <option>오피스텔</option><option>원룸</option><option>투룸</option>
+            <option>빌라·다세대</option><option>아파트</option><option>단독·다가구</option>
+          </select></div>
+      </div>
+      <div class="f">
+        <label for="cRegion">동네 <small>선택</small></label>
+        <input class="inp" id="cRegion" type="text" maxlength="20" placeholder="예) 부천시 심곡동">
+      </div>
+      <button type="button" class="btn primary" id="btnCard">리포트 카드 만들기</button>
+      <div class="cardprev" id="cardWrap">
+        <div class="ph" id="cardPh">카드를 만들면 여기에 미리보기가 나와요</div>
+        <img id="cardImg" class="hidden" alt="이사 준비 리포트 카드">
+      </div>
+      <div class="btn-row hidden" id="cardBtns">
+        <button type="button" class="btn ghost" id="btnSave">이미지 저장</button>
+        <button type="button" class="btn mint" id="btnShare">공유하기</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════ 수익 연결 ══════════ -->
+  <div class="reco-wrap">
+    <h2>이사 준비하다 보면, 돈도 같이 챙겨요</h2>
+    <a class="reco" href="https://www.latpeed.com/products/WmxTd" target="_blank" rel="noopener noreferrer">
+      <span class="ico">📒</span>
+      <span class="txt">
+        <span class="tag">2027 가계부 · 래피드</span>
+        <span class="t">2027 만년형 가계부 플래너 7종 풀세트</span>
+        <span class="d">이사비·관리비·고정비까지 한 장에 · 표지 포함 7페이지 · 5,000원</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="reco" href="https://dandankong.tistory.com" target="_blank" rel="noopener noreferrer">
+      <span class="ico">💸</span>
+      <span class="txt">
+        <span class="tag">생활경제 · 티스토리</span>
+        <span class="t">단단콩의 머니노트</span>
+        <span class="d">전월세·청약·지원금 아끼는 정보 모음</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="reco" href="https://blog.naver.com/honeydandan" target="_blank" rel="noopener noreferrer">
+      <span class="ico">🍯</span>
+      <span class="txt">
+        <span class="tag">살림 · 네이버 블로그</span>
+        <span class="t">단단한 일상 꿀머니</span>
+        <span class="d">자취 살림·생활 꿀팁과 수익화 기록</span>
+      </span>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+  <p class="disc">
+    이 페이지에는 단단콩의 제휴·판매 링크가 포함되어 있어요. 링크를 통해 구매해도 가격은 똑같아요.<br>
+    계산 결과와 체크리스트는 참고용이에요. 요율·보증 조건은 법령과 기관 정책에 따라 바뀔 수 있으니 계약 전 공식 자료와 중개대상물 확인·설명서를 함께 확인해 주세요. 법률 자문이 아니에요.
+  </p>
+  <p class="foot">© 2026 단단콩 · 자취방 도구</p>
+  <p class="foot" style="margin-top:6px">브라우저 메뉴에서 <b style="font-weight:400">홈 화면에 추가</b>하면 앱처럼 써요.</p>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ══════════ 데이터 ══════════ */
+var KEY='dandan-house-v1';
+var DEF={deal:'month',dep:1000,rent:50,price:30000,vat:'in',checks:{},
+  card:{nick:'',date:'',region:'',type:'오피스텔'},safety:{price:'',loan:'',senior:'',dep:''}};
+
+var RATES={
+  sale:[
+    {max:5e7,rate:0.006,cap:250000,label:'5천만원 미만'},
+    {max:2e8,rate:0.005,cap:800000,label:'5천만원 이상 ~ 2억원 미만'},
+    {max:9e8,rate:0.004,cap:null,label:'2억원 이상 ~ 9억원 미만'},
+    {max:12e8,rate:0.005,cap:null,label:'9억원 이상 ~ 12억원 미만'},
+    {max:15e8,rate:0.006,cap:null,label:'12억원 이상 ~ 15억원 미만'},
+    {max:Infinity,rate:0.007,cap:null,label:'15억원 이상'}
+  ],
+  lease:[
+    {max:5e7,rate:0.005,cap:200000,label:'5천만원 미만'},
+    {max:1e8,rate:0.004,cap:300000,label:'5천만원 이상 ~ 1억원 미만'},
+    {max:6e8,rate:0.003,cap:null,label:'1억원 이상 ~ 6억원 미만'},
+    {max:12e8,rate:0.004,cap:null,label:'6억원 이상 ~ 12억원 미만'},
+    {max:15e8,rate:0.005,cap:null,label:'12억원 이상 ~ 15억원 미만'},
+    {max:Infinity,rate:0.006,cap:null,label:'15억원 이상'}
+  ]
+};
+
+var STAGES=[
+  {id:'before',title:'계약 전',items:[
+    {t:'등기부등본 갑구',d:'소유자가 계약 상대방과 같은지, 압류·가압류·경매신청·가등기가 없는지 확인해요.'},
+    {t:'등기부등본 을구',d:'근저당 채권최고액과 선순위 보증금을 더해 시세의 70%를 넘으면 위험해요. 채권최고액은 대출의 약 120%예요.'},
+    {t:'신탁 등기 확인',d:"갑구에 '신탁'이 보이면 신탁원부를 떼고 수탁회사의 임대차 동의를 받아야 해요."},
+    {t:'건축물대장',d:'위반건축물 표기, 불법 증축, 주거용 여부를 확인해요. 위반건축물은 보증보험 가입이 막혀요.'},
+    {t:'임대인 신분·계좌',d:'신분증 이름과 등기부 소유자가 같고, 입금 계좌 예금주도 같은지 확인해요.'},
+    {t:'세금 체납',d:'임대인 동의를 받아 홈택스·위택스에서 국세·지방세 체납을 확인해요.'},
+    {t:'시세 확인',d:'KB시세·실거래가로 시세를 확인하고, 보증금이 시세의 70%를 넘으면 깡통전세 위험이 있어요.'},
+    {t:'전입세대확인서',d:'다가구·단독은 다른 세대 전입 내역과 그 보증금(선순위)을 함께 확인해요.'},
+    {t:'HUG 가입 가능 여부',d:'안심전세 앱에서 주소만 넣어 전세보증금반환보증 가입이 가능한지 미리 조회해요.'},
+    {t:'중개사 등록 확인',d:'중개사무소 등록번호를 확인하고 중개대상물 확인·설명서를 요구해요. 집주인 직거래면 등기부를 더 꼼꼼히 봐요.'}
+  ]},
+  {id:'deal',title:'계약 당일',items:[
+    {t:'계약서 기본 기재',d:'주소(동·호수까지), 보증금·월세, 계약기간, 잔금일, 입금 계좌, 특약을 빠짐없이 적어요.'},
+    {t:'등기부 당일 재확인',d:'계약 직전에 등기부등본을 다시 떼서 새 근저당·압류가 없는지 봐요.'},
+    {t:'특약 5종 넣기',d:'아래 특약을 계약서에 그대로 적고 임대인 도장을 받아요.'},
+    {t:'계약금 이체',d:'현금 대신 임대인 명의 계좌로 이체하고 이체내역·영수증을 보관해요.'},
+    {t:'중개대상물 확인·설명서',d:'중개보수·실비 산출 내역이 적힌 설명서를 받아요.'},
+    {t:'계약서 보관',d:'원본을 받고 모든 페이지를 촬영해 두세요. 도장·서명이 빠진 페이지가 없는지 확인해요.'},
+    {t:'임대차 신고 대상 확인',d:'보증금 6천만원 초과 또는 월세 30만원 초과면 30일 안에 신고해야 하고, 신고하면 확정일자가 자동으로 붙어요.'}
+  ]},
+  {id:'close',title:'잔금 · 입주',items:[
+    {t:'잔금 전 등기부 재확인',d:'잔금 당일 다시 등기부를 떼서 근저당·압류가 새로 생기지 않았는지 확인해요.'},
+    {t:'잔금 이체',d:'임대인 명의 계좌로 보내고 이체내역을 보관해요. 현금·제3자 계좌 요구는 거절해요.'},
+    {t:'시설·열쇠·계량기 확인',d:'열쇠와 도어락 비번, 가전 작동, 전기·가스·수도 계량기 숫자를 사진으로 남겨요.'},
+    {t:'전입신고',d:'이사 당일 정부24 또는 주민센터에서 전입신고를 해요. 대항력은 인도 + 전입신고로 생겨요.'},
+    {t:'확정일자',d:'주민센터·온라인에서 확정일자를 받아요. 임대차 신고를 하면 자동으로 부여돼요.'},
+    {t:'HUG 보증보험',d:'전입·확정일자 직후 신청해요. 계약기간의 1/2이 지나면 신규 가입이 안 돼요.'},
+    {t:'임대차 신고',d:'신고 대상이면 계약일부터 30일 안에 임대인과 함께 신고해요. 미신고 과태료가 있어요.'},
+    {t:'보증금 반환 대비',d:'만료 2개월 전 갱신 거절·증액 통보를 확인하고, 만료 전 집주인과 반환 일정을 문자로 남겨요.'}
+  ]},
+  {id:'room',title:'방 보기 현장',items:[
+    {t:'수압',d:'샤워기와 세면대를 동시에 틀어 물줄기를 확인해요.'},
+    {t:'배수',d:'화장실·싱크대 하수구의 물빠짐, 역류, 냄새를 확인해요.'},
+    {t:'곰팡이',d:'천장·벽지·창틀·실리콘을 살펴요. 새로 도배한 자국은 의심해 봐요.'},
+    {t:'채광',d:'낮 시간대에 직접 가서 햇빛 방향과 들어오는 시간을 봐요.'},
+    {t:'방음',d:'창문을 닫고 바깥 소리, 윗집 발소리, 옆집 소리를 확인해요.'},
+    {t:'결로·단열',d:'창틀 물방울, 벽 온도, 바닥 냉기를 확인해요.'},
+    {t:'보일러·온수',d:'온수를 틀어 콸콸 나오는지, 난방이 빨리 데워지는지 봐요.'},
+    {t:'전기',d:'콘센트 개수·위치, 차단기 위치, 누전 여부를 확인해요.'},
+    {t:'인터넷',d:'통신사 설치 가능 여부와 기존 회선을 확인해요.'},
+    {t:'창문·방범',d:'잠금장치, 1층·반지하 창문, 현관 이중잠금을 확인해요.'},
+    {t:'벌레',d:'싱크대 밑·배수구·창틀 틈을 보고 방충망 상태도 확인해요.'},
+    {t:'관리비',d:'항목(수도·전기·가스·인터넷 포함 여부)과 지난달 금액을 물어봐요.'},
+    {t:'주차·분리수거',d:'주차 가능 대수, 분리수거장 위치와 배출 요일을 확인해요.'},
+    {t:'교통·생활',d:'역·버스 정류장 거리, 편의점·마트·병원 위치를 봐요.'},
+    {t:'옵션 가전',d:'냉장고·세탁기·에어컨·인덕션 작동과 수리 책임을 확인해요.'},
+    {t:'원상복구',d:'퇴거 시 원상복구 범위와 도배·장판 책임을 계약 전에 물어봐요.'},
+    {t:'소음·냄새',d:'창문 밖 도로·식당·공사 소음과 담배 냄새를 확인해요.'},
+    {t:'물때·녹물',d:'수돗물을 틀어 녹물·물때를 확인하고 옥상 물탱크 청소 주기를 물어봐요.'}
+  ]},
+  {id:'move',title:'이사 준비',items:[
+    {t:'이사업체 견적 2곳',d:'같은 조건으로 2곳 이상 견적을 받고 방문견적 여부를 확인해요.'},
+    {t:'예산 정리',d:'보증금·복비·이사비·청소비·첫 달 관리비를 합쳐 예산을 잡아요.'},
+    {t:'인터넷 이전·신규',d:'통신사 이전 또는 신규 설치를 D-7까지 예약해요.'},
+    {t:'전기·가스',d:'에너지마켓·도시가스사에 이전 또는 신규를 신청해요.'},
+    {t:'주소 이전',d:'전입신고와 함께 은행·카드·배송지 주소를 바꿔요.'},
+    {t:'도어락 비번',d:'입주 당일 비번을 바꾸고 관리사무소에 확인해요.'},
+    {t:'우편물·자동이체',d:'우편물 전송 서비스와 자동이체 결제일을 정리해요.'},
+    {t:'입주 청소',d:'청소 업체를 예약하고 입주 전 상태를 촬영해요.'},
+    {t:'하자 사진 보관',d:'입주 당일 집 상태를 날짜 찍어 남기고 임대인에게 문자로 보내요.'}
+  ]}
+];
+
+var ALL=[];
+STAGES.forEach(function(s){ s.items.forEach(function(it,i){ it.id=s.id+'-'+i; ALL.push(it); }); });
+
+var CLAUSES=[
+  {t:'① 권리제한 말소',c:'임대인은 잔금일까지 이 목적물에 설정된 근저당권·가압류·압류·경매신청 등 권리제한을 모두 말소하고, 이를 이행하지 못할 경우 임차인은 이 계약을 해제할 수 있으며 임대인은 계약금을 포함하여 임차인이 지급한 금액 전액을 즉시 반환한다.'},
+  {t:'② 신탁 부동산 동의',c:'이 목적물이 신탁 부동산인 경우 임대인은 잔금일까지 수탁자의 임대차 동의서(또는 승낙서)를 제출한다. 미제출 시 임차인은 계약을 해제하고 임대인은 지급받은 금액 전액을 반환한다.'},
+  {t:'③ 세금 체납 공제',c:'잔금일 현재 임대인의 국세·지방세 체납액이 확인되는 경우, 임차인은 잔금에서 해당 금액을 공제하거나 계약을 해제할 수 있다.'},
+  {t:'④ 하자 수리·보증보험 협조',c:'임대인은 잔금일까지 누수·곰팡이·보일러·에어컨 등 하자를 수리하여 인도하고, 임차인의 전입신고·확정일자 및 전세보증금반환보증(HUG) 가입에 필요한 서류 제공에 협조한다. 임대인 귀책으로 보증 가입이 불가한 경우 임차인은 계약을 해제할 수 있다.'},
+  {t:'⑤ 갱신·보증금 반환',c:'임대인은 계약기간 만료 2개월 전까지 갱신 거절 또는 보증금 증액을 서면으로 통지하지 아니한 경우 동일 조건으로 갱신하며, 만료 시 보증금은 임차인이 지정한 계좌로 반환한다.'}
+];
+
+/* ══════════ 상태 ══════════ */
+var S=load();
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function load(){
+  try{
+    var raw=JSON.parse(localStorage.getItem(KEY)||'null');
+    if(!raw) return clone(DEF);
+    var s=Object.assign({},DEF,raw);
+    s.checks=raw.checks||{};
+    s.card=Object.assign({},DEF.card,raw.card||{});
+    s.safety=Object.assign({},DEF.safety,raw.safety||{});
+    return s;
+  }catch(e){ return clone(DEF); }
+}
+function save(){ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} }
+
+/* ══════════ 헬퍼 ══════════ */
+function $(id){ return document.getElementById(id); }
+function fm(n){ return Number(n||0).toLocaleString('ko-KR'); }
+function won(n){ return fm(Math.round(n))+'원'; }
+function manLabel(m){
+  m=Math.max(0,Number(m)||0);
+  if(m>=10000){
+    var eok=Math.floor(m/10000), rest=m%10000;
+    return eok+'억'+(rest?(' '+fm(rest)+'만'):'')+'원';
+  }
+  return fm(m)+'만원';
+}
+function pct(r){ return (r*100).toFixed(1)+'%'; }
+function toast(msg){
+  var t=$('toast'); t.textContent=msg; t.classList.add('on');
+  clearTimeout(toast._tm); toast._tm=setTimeout(function(){ t.classList.remove('on'); },2200);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text);
+  }
+  return new Promise(function(res,rej){
+    var ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); res(); }catch(e){ rej(e); }
+    document.body.removeChild(ta);
+  });
+}
+
+/* ══════════ 요율표 ══════════ */
+function buildTable(){
+  var tb=$('rateBody'); tb.innerHTML='';
+  [['sale','매매 · 교환'],['lease','임대차 (전세 · 월세)']].forEach(function(pair){
+    var tr=document.createElement('tr'); tr.className='grp';
+    tr.innerHTML='<td colspan="3">'+pair[1]+'</td>'; tb.appendChild(tr);
+    RATES[pair[0]].forEach(function(t,i){
+      var r=document.createElement('tr');
+      r.dataset.kind=pair[0]; r.dataset.idx=i;
+      r.innerHTML='<td>'+t.label+'</td><td>'+pct(t.rate)+'</td><td>'+(t.cap?won(t.cap):'없음')+'</td>';
+      tb.appendChild(r);
+    });
+  });
+}
+
+/* ══════════ 복비 계산 ══════════ */
+function computeFee(){
+  var deal=S.deal, trade=0, conv=null, rule='';
+  if(deal==='sale'){
+    trade=Math.max(0,Number(S.price)||0)*10000;
+  }else if(deal==='jeonse'){
+    trade=Math.max(0,Number(S.dep)||0)*10000;
+  }else{
+    var dep=Math.max(0,Number(S.dep)||0)*10000;
+    var rent=Math.max(0,Number(S.rent)||0)*10000;
+    if(rent===0){ trade=dep; rule='월세가 0원이라 전세처럼 보증금으로 계산했어요.'; }
+    else{
+      conv=dep+rent*100;
+      if(conv<50000000){
+        trade=dep+rent*70;
+        rule='환산보증금('+won(conv)+')이 5,000만원 미만이라 보증금 + 월세×70으로 다시 계산했어요.';
+      }else{
+        trade=conv;
+        rule='보증금 + 월세×100 = 환산보증금으로 계산했어요.';
+      }
+    }
+  }
+  var table=(deal==='sale')?RATES.sale:RATES.lease;
+  var idx=0;
+  for(var i=0;i<table.length;i++){ if(trade<table[i].max){ idx=i; break; } idx=i; }
+  var t=table[idx];
+  var raw=Math.round(trade*t.rate);
+  var fee=t.cap?Math.min(raw,t.cap):raw;
+  var capped=!!(t.cap && raw>t.cap);
+  var vat=(S.vat==='ex')?Math.round(fee*0.1):0;
+  return {trade:trade,conv:conv,rule:rule,idx:idx,t:t,raw:raw,fee:fee,capped:capped,vat:vat,total:fee+vat};
+}
+
+function renderFee(){
+  var r=computeFee();
+
+  ['dep','rent','price'].forEach(function(id){
+    var el=$(id); if(el && el.value!==String(S[id])) el.value=S[id];
+  });
+
+  var labels={month:'월세·반전세',jeonse:'전세',sale:'매매'};
+  var big=$('feeBig'), sub=$('feeBigSub'), lines=$('feeLines'), warn=$('feeWarn');
+
+  if(!r.trade || r.trade<0){
+    big.innerHTML='—';
+    sub.textContent='보증금·월세를 넣으면 바로 계산돼요.';
+    lines.innerHTML='<div class="line"><span>금액을 넣어 주세요</span><b>-</b></div>';
+    warn.innerHTML='';
+  }else{
+    big.innerHTML=fm(Math.round(r.total))+'<small>원</small>';
+    sub.textContent=labels[S.deal]+' · 거래금액 '+won(r.trade)+' · 상한요율 '+pct(r.t.rate)+(S.vat==='ex'?' · 부가세 별도':' · 부가세 포함');
+    var rows=[];
+    if(S.deal==='month' && r.conv!==null){
+      rows.push(['환산보증금 (보증금+월세×100)',won(r.conv)]);
+    }
+    rows.push(['거래금액',won(r.trade)]);
+    rows.push(['적용 구간',r.t.label]);
+    rows.push(['상한요율',pct(r.t.rate)]);
+    rows.push(['요율 산출액',won(r.raw)]);
+    if(r.t.cap) rows.push(['한도액',won(r.t.cap)]);
+    rows.push(['중개보수 상한',won(r.fee)]);
+    if(S.vat==='ex') rows.push(['부가세 10%','+'+won(r.vat)]);
+    var html='';
+    rows.forEach(function(x){ html+='<div class="line"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'; });
+    html+='<div class="line total"><span>'+(S.vat==='ex'?'부가세 포함 합계':'부가세 포함 금액')+'</span><b>'+won(r.total)+'</b></div>';
+    lines.innerHTML=html;
+
+    var w='';
+    if(r.rule) w+='<div class="verdict"><b>'+r.rule+'</b></div>';
+    if(r.capped) w+='<div class="verdict warn">산출액이 한도액보다 커서 <b>'+won(r.t.cap)+'</b>이 상한이 됐어요.</div>';
+    if(S.vat==='ex') w+='<div class="verdict">법정 상한은 부가세 별도 금액이에요. 일반과세 사무소는 10%(<b>'+won(r.vat)+'</b>)를 더 받을 수 있어요.</div>';
+    warn.innerHTML=w;
+  }
+
+  // 요율표 하이라이트
+  var rowsAll=$('rateBody').querySelectorAll('tr[data-kind]');
+  for(var i=0;i<rowsAll.length;i++){
+    var tr=rowsAll[i];
+    if(tr.dataset.kind===((S.deal==='sale')?'sale':'lease') && Number(tr.dataset.idx)===r.idx && r.trade>0) tr.classList.add('on');
+    else tr.classList.remove('on');
+  }
+}
+
+/* ══════════ 보증금 안전 계산 ══════════ */
+function renderSafety(){
+  var p=Math.max(0,Number(S.safety.price)||0)*10000;
+  var loan=Math.max(0,Number(S.safety.loan)||0)*10000;
+  var sen=Math.max(0,Number(S.safety.senior)||0)*10000;
+  var dep=Math.max(0,Number(S.safety.dep)||0)*10000;
+  var out=$('safetyOut');
+  ['sPrice','sLoan','sSenior','sDep'].forEach(function(id){
+    var key={sPrice:'price',sLoan:'loan',sSenior:'senior',sDep:'dep'}[id];
+    var el=$(id); if(el && el.value!==String(S.safety[key])) el.value=S.safety[key];
+  });
+  if(!p){
+    out.innerHTML='<div class="line"><span>시세를 넣으면 계산돼요</span><b>-</b></div>';
+    return;
+  }
+  var total=loan+sen+dep;
+  var ratio=total/p*100;
+  var hugLimit=p*0.9-loan-sen;
+  var cls='', label='', msg='';
+  if(ratio>80){ cls='bad'; label='위험'; msg='시세의 80%를 넘었어요. 집값이 조금만 떨어져도 보증금을 다 못 받을 수 있어요.'; }
+  else if(ratio>70){ cls='warn'; label='주의'; msg='시세의 70%를 넘었어요. HUG 가입이 되는지, 선순위가 더 없는지 꼭 확인하세요.'; }
+  else { cls=''; label='안전선 안'; msg='보증금과 선순위를 합쳐도 시세의 70% 이하예요. 그래도 등기부는 잔금 당일 다시 확인하세요.'; }
+
+  var h='';
+  h+='<div class="line"><span>시세</span><b>'+won(p)+'</b></div>';
+  h+='<div class="line"><span>근저당 채권최고액</span><b>'+won(loan)+'</b></div>';
+  h+='<div class="line"><span>선순위 보증금</span><b>'+won(sen)+'</b></div>';
+  h+='<div class="line"><span>내 보증금</span><b>'+won(dep)+'</b></div>';
+  h+='<div class="line total"><span>시세 대비 합계</span><b>'+ratio.toFixed(1)+'%</b></div>';
+  h+='<div class="verdict '+cls+'"><b>'+label+'</b> · '+msg+'</div>';
+  if(hugLimit>0){
+    h+='<div class="verdict '+(dep<=hugLimit?'':'warn')+'">HUG 가입 한도(시세×90% − 선순위)는 <b>'+won(hugLimit)+'</b>이에요. '+(dep<=hugLimit?'내 보증금이 한도 안에 들어와요.':'내 보증금이 한도를 넘어서 가입이 안 될 수 있어요.')+'</div>';
+  }else{
+    h+='<div class="verdict bad">선순위채권만으로 이미 시세의 90%를 넘어 <b>HUG 가입이 어려워요</b>.</div>';
+  }
+  out.innerHTML=h;
+}
+
+/* ══════════ 체크리스트 ══════════ */
+function renderStages(){
+  STAGES.forEach(function(s){
+    var host=$('stage-'+s.id);
+    if(!host) return;
+    host.innerHTML='';
+    s.items.forEach(function(it){
+      var lab=document.createElement('label');
+      lab.className='chk';
+      var inp=document.createElement('input');
+      inp.type='checkbox'; inp.dataset.ck=it.id;
+      inp.checked=!!S.checks[it.id];
+      var box=document.createElement('span'); box.className='box';
+      var tx=document.createElement('span'); tx.className='tx';
+      var b=document.createElement('b'); b.textContent=it.t;
+      var em=document.createElement('em'); em.textContent=it.d;
+      tx.appendChild(b); tx.appendChild(em);
+      lab.appendChild(inp); lab.appendChild(box); lab.appendChild(tx);
+      host.appendChild(lab);
+    });
+  });
+  renderProgress();
+}
+
+function renderProgress(){
+  var total=ALL.length, done=0;
+  STAGES.forEach(function(s){
+    var d=0;
+    s.items.forEach(function(it){ if(S.checks[it.id]) d++; });
+    done+=d;
+    var c=$('cnt-'+s.id), b=$('bar-'+s.id);
+    if(c) c.textContent=d;
+    if(b) b.style.width=(s.items.length?Math.round(d/s.items.length*100):0)+'%';
+  });
+  var pctAll=total?Math.round(done/total*100):0;
+  if($('obar')) $('obar').style.width=pctAll+'%';
+  if($('otxt')) $('otxt').textContent=done;
+  if($('ototal')) $('ototal').textContent=total;
+  if($('chipTotal')) $('chipTotal').textContent=total;
+  var mp=$('miniprog');
+  if(mp){
+    var h='';
+    STAGES.forEach(function(s){
+      var d=0; s.items.forEach(function(it){ if(S.checks[it.id]) d++; });
+      var p=s.items.length?Math.round(d/s.items.length*100):0;
+      h+='<div class="mp"><span>'+s.title+'</span><span class="bar"><i class="'+(p===100?'done':'')+'" style="width:'+p+'%"></i></span><em>'+d+'/'+s.items.length+'</em></div>';
+    });
+    mp.innerHTML=h;
+  }
+}
+
+/* ══════════ 특약 ══════════ */
+function renderClauses(){
+  var host=$('clauseList'); host.innerHTML='';
+  CLAUSES.forEach(function(c){
+    var d=document.createElement('div'); d.className='clause';
+    var t=document.createElement('p'); t.className='t'; t.textContent=c.t;
+    var p=document.createElement('p'); p.className='c'; p.textContent=c.c;
+    var btn=document.createElement('button'); btn.type='button'; btn.className='cpy'; btn.textContent='복사';
+    btn.addEventListener('click',function(){
+      copyText(c.c).then(function(){ toast('특약을 복사했어요'); }).catch(function(){ toast('복사가 안 됐어요. 길게 눌러 복사해 주세요'); });
+    });
+    d.appendChild(t); d.appendChild(p); d.appendChild(btn);
+    host.appendChild(d);
+  });
+}
+
+/* ══════════ 리포트 카드 ══════════ */
+function stageCount(s){
+  var d=0; s.items.forEach(function(it){ if(S.checks[it.id]) d++; });
+  return d;
+}
+function dday(){
+  var v=S.card.date;
+  if(!v) return null;
+  var parts=v.split('-');
+  var d=new Date(Number(parts[0]),Number(parts[1])-1,Number(parts[2]));
+  var today=new Date(); today.setHours(0,0,0,0);
+  return Math.round((d-today)/86400000);
+}
+function roundRect(g,x,y,w,h,r){
+  g.beginPath();
+  g.moveTo(x+r,y); g.arcTo(x+w,y,x+w,y+h,r); g.arcTo(x+w,y+h,x,y+h,r);
+  g.arcTo(x,y+h,x,y,r); g.arcTo(x,y,x+w,y,r); g.closePath();
+}
+function wrapText(g,text,x,y,maxW,lh,maxLines){
+  var words=text.split(' ');
+  var line='', lines=[];
+  for(var i=0;i<words.length;i++){
+    var test=line?line+' '+words[i]:words[i];
+    if(g.measureText(test).width>maxW && line){ lines.push(line); line=words[i]; }
+    else line=test;
+  }
+  if(line) lines.push(line);
+  if(maxLines && lines.length>maxLines){
+    lines=lines.slice(0,maxLines);
+    lines[maxLines-1]=lines[maxLines-1].slice(0,-1)+'…';
+  }
+  lines.forEach(function(l,i){ g.fillText(l,x,y+i*lh); });
+  return y+lines.length*lh;
+}
+
+function cardData(){
+  var r=computeFee();
+  var before=stageCount(STAGES[0]), deal=stageCount(STAGES[1]), close=stageCount(STAGES[2]), room=stageCount(STAGES[3]), move=stageCount(STAGES[4]);
+  var remaining=[];
+  STAGES.forEach(function(s){ s.items.forEach(function(it){ if(!S.checks[it.id] && remaining.length<4) remaining.push(it.t); }); });
+  return {r:r,before:before,deal:deal,close:close,room:room,move:move,remaining:remaining};
+}
+
+async function buildCard(){
+  if(document.fonts && document.fonts.ready){ try{ await document.fonts.ready; }catch(e){} }
+  var d=cardData(), r=d.r;
+  var cv=document.createElement('canvas'); cv.width=1080; cv.height=1350;
+  var g=cv.getContext('2d');
+
+  var bg=g.createLinearGradient(0,0,1080,1350);
+  bg.addColorStop(0,'#F4FAF4'); bg.addColorStop(.55,'#FAF6EF'); bg.addColorStop(1,'#F2F0FA');
+  g.fillStyle=bg; g.fillRect(0,0,1080,1350);
+  var rg=g.createRadialGradient(980,90,10,980,90,430);
+  rg.addColorStop(0,'rgba(108,174,138,.22)'); rg.addColorStop(1,'rgba(108,174,138,0)');
+  g.fillStyle=rg; g.fillRect(0,0,1080,700);
+  var rg2=g.createRadialGradient(80,1280,10,80,1280,420);
+  rg2.addColorStop(0,'rgba(238,176,138,.22)'); rg2.addColorStop(1,'rgba(238,176,138,0)');
+  g.fillStyle=rg2; g.fillRect(0,800,700,1350-800);
+
+  // 브랜드 칩
+  g.fillStyle='rgba(255,255,255,.92)';
+  roundRect(g,70,76,470,64,32); g.fill();
+  g.strokeStyle='rgba(108,174,138,.32)'; g.lineWidth=2; roundRect(g,70,76,470,64,32); g.stroke();
+  g.fillStyle='#6CAE8A'; g.beginPath(); g.arc(108,108,10,0,Math.PI*2); g.fill();
+  g.fillStyle='#3C7A5B'; g.font='500 25px "Gowun Dodum", sans-serif';
+  g.fillText('단단콩 · 자취방 이사 리포트', 130, 117);
+
+  // 제목
+  g.fillStyle='#2C6046'; g.font='700 62px "Gowun Batang", serif';
+  g.fillText('나의 이사 준비 리포트', 72, 240);
+
+  var info=[S.card.region,S.card.type].filter(Boolean).join(' · ');
+  var nick=S.card.nick?(S.card.nick+'님의 '):'';
+  g.fillStyle='#7C8A80'; g.font='400 28px "Gowun Dodum", sans-serif';
+  g.fillText(nick+(info||'자취방 구하기'), 74, 292);
+
+  // 메인 카드
+  g.save();
+  g.shadowColor='rgba(60,74,65,.12)'; g.shadowBlur=40; g.shadowOffsetY=18;
+  g.fillStyle='#FFFFFF'; roundRect(g,56,330,968,610,38); g.fill();
+  g.restore();
+
+  // 이사일 / D-day
+  g.fillStyle='#8A9A90'; g.font='400 23px "Gowun Dodum", sans-serif';
+  g.fillText('이사 예정일', 108, 400);
+  g.fillStyle='#3B4A41'; g.font='700 38px "Gowun Batang", serif';
+  var dateTxt='미정';
+  if(S.card.date){ var p=S.card.date.split('-'); dateTxt=p[0]+'.'+p[1]+'.'+p[2]; }
+  g.fillText(dateTxt, 108, 448);
+  var dd=dday();
+  if(dd!==null){
+    var ddTxt=dd>0?('D-'+dd):(dd===0?'D-DAY':'D+'+Math.abs(dd));
+    g.fillStyle='#3C7A5B'; g.font='700 40px "Gowun Batang", serif';
+    g.textAlign='right'; g.fillText(ddTxt, 972, 440); g.textAlign='left';
+  }
+
+  // 금액 3칸
+  g.strokeStyle='rgba(60,74,65,.10)'; g.lineWidth=2;
+  g.beginPath(); g.moveTo(108,486); g.lineTo(972,486); g.stroke();
+
+  var cols;
+  var feeText=r.trade>0?(fm(Math.round(r.total))+'원'):'-';
+  if(S.deal==='sale'){
+    cols=[[108,'매매가',manLabel(S.price)],[400,'거래 유형','매매'],[690,'예상 복비',feeText]];
+  }else if(S.deal==='jeonse'){
+    cols=[[108,'전세보증금',manLabel(S.dep)],[400,'월세','없음'],[690,'예상 복비',feeText]];
+  }else{
+    cols=[[108,'보증금',manLabel(S.dep)],[400,'월세',manLabel(S.rent)],[690,'예상 복비',feeText]];
+  }
+  cols.forEach(function(c){
+    g.fillStyle='#8A9A90'; g.font='400 22px "Gowun Dodum", sans-serif';
+    g.fillText(c[1],c[0],534);
+    g.fillStyle='#3B4A41'; g.font='700 34px "Gowun Batang", serif';
+    g.fillText(c[2],c[0],582);
+  });
+
+  // 진행률
+  g.strokeStyle='rgba(60,74,65,.10)'; g.beginPath(); g.moveTo(108,626); g.lineTo(972,626); g.stroke();
+  var rows=[
+    ['계약 전',d.before,10],['계약 당일',d.deal,7],['잔금·입주',d.close,8],
+    ['방 보기',d.room,18],['이사 준비',d.move,9]
+  ];
+  var y=676;
+  rows.forEach(function(row){
+    g.fillStyle='#3B4A41'; g.font='400 25px "Gowun Dodum", sans-serif';
+    g.fillText(row[0],108,y);
+    var bx=300,bw=530,bh=15;
+    g.fillStyle='#EDF2EC'; roundRect(g,bx,y-12,bw,bh,7); g.fill();
+    var p=Math.round(row[1]/row[2]*100);
+    if(p>0){
+      g.fillStyle='#6CAE8A'; roundRect(g,bx,y-12,Math.max(14,bw*p/100),bh,7); g.fill();
+    }
+    g.fillStyle='#7C8A80'; g.font='400 22px "Gowun Dodum", sans-serif';
+    g.textAlign='right'; g.fillText(row[1]+'/'+row[2],972,y); g.textAlign='left';
+    y+=44;
+  });
+
+  // 남은 체크
+  g.fillStyle='#3C7A5B'; g.font='700 34px "Gowun Batang", serif';
+  g.fillText('아직 남은 체크', 72, 1000);
+  g.fillStyle='#5F7167'; g.font='400 26px "Gowun Dodum", sans-serif';
+  if(d.remaining.length){
+    var yy=1052;
+    d.remaining.forEach(function(t){
+      g.fillStyle='#6CAE8A'; g.beginPath(); g.arc(84,yy-9,5,0,Math.PI*2); g.fill();
+      g.fillStyle='#5F7167';
+      yy=wrapText(g,t,104,yy,840,40,1)+4;
+    });
+  }else{
+    g.fillStyle='#3C7A5B'; g.fillText('전부 체크 완료! 이제 이사만 남았어요 🎉', 74, 1052);
+  }
+
+  // 푸터
+  g.strokeStyle='rgba(60,74,65,.10)'; g.lineWidth=2;
+  g.beginPath(); g.moveTo(72,1234); g.lineTo(1008,1234); g.stroke();
+  g.fillStyle='#9FAEA5'; g.font='400 21px "Gowun Dodum", sans-serif';
+  g.fillText('dandankong95.github.io/dandan-house-check', 72, 1272);
+  var today=new Date();
+  var ts=today.getFullYear()+'.'+String(today.getMonth()+1).padStart(2,'0')+'.'+String(today.getDate()).padStart(2,'0');
+  g.textAlign='right'; g.fillText(ts, 1008, 1272); g.textAlign='left';
+
+  var img=$('cardImg');
+  img.src=cv.toDataURL('image/png');
+  img.dataset.name='단단콩_이사준비리포트_'+ts.replace(/\./g,'')+'.png';
+  img.classList.remove('hidden');
+  $('cardPh').classList.add('hidden');
+  $('cardBtns').classList.remove('hidden');
+  toast('리포트 카드를 만들었어요');
+}
+
+/* ══════════ 탭 ══════════ */
+function showTab(which,push){
+  var tabs=[['fee','tab-fee','panel-fee'],['safe','tab-safe','panel-safe'],['move','tab-move','panel-move']];
+  tabs.forEach(function(t){
+    var is=t[0]===which;
+    $(t[1]).setAttribute('aria-selected',is?'true':'false');
+    $(t[2]).classList.toggle('hidden',!is);
+  });
+  if(push){ try{ history.replaceState(null,'','#'+which); }catch(e){} }
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ══════════ 이벤트 ══════════ */
+function bind(){
+  document.querySelectorAll('.tab').forEach(function(b){
+    b.addEventListener('click',function(){ showTab(b.dataset.tab,true); });
+  });
+
+  $('dealSeg').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-deal]'); if(!b) return;
+    S.deal=b.dataset.deal; save();
+    this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed',x===b?'true':'false'); });
+    $('grpDep').classList.toggle('hidden',S.deal==='sale');
+    $('grpRent').classList.toggle('hidden',S.deal!=='month');
+    $('grpPrice').classList.toggle('hidden',S.deal!=='sale');
+    $('depLabel').innerHTML=(S.deal==='jeonse'?'전세보증금':'보증금')+' <small>만원</small>';
+    renderFee();
+  });
+
+  $('vatSeg').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-vat]'); if(!b) return;
+    S.vat=b.dataset.vat; save();
+    this.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed',x===b?'true':'false'); });
+    renderFee();
+  });
+
+  ['dep','rent','price'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      var v=this.value===''?'':Number(this.value);
+      S[id]=v; save(); renderFee();
+    });
+  });
+
+  ['sPrice','sLoan','sSenior','sDep'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      var key={sPrice:'price',sLoan:'loan',sSenior:'senior',sDep:'dep'}[id];
+      S.safety[key]=this.value===''?'':Number(this.value);
+      save(); renderSafety();
+    });
+  });
+
+  document.addEventListener('change',function(e){
+    var t=e.target;
+    if(t && t.matches('input[type=checkbox][data-ck]')){
+      if(t.checked) S.checks[t.dataset.ck]=1; else delete S.checks[t.dataset.ck];
+      save(); renderProgress();
+    }
+  });
+
+  $('copyAll').addEventListener('click',function(){
+    var text=CLAUSES.map(function(c){ return c.t.replace(/^[①②③④⑤]\s*/,'')+'\n'+c.c; }).join('\n\n');
+    copyText(text).then(function(){ toast('특약 5종을 복사했어요'); }).catch(function(){ toast('복사가 안 됐어요. 길게 눌러 복사해 주세요'); });
+  });
+
+  ['cNick','cRegion','cDate','cType'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      var key={cNick:'nick',cRegion:'region',cDate:'date',cType:'type'}[id];
+      S.card[key]=this.value; save();
+    });
+    $(id).addEventListener('change',function(){
+      var key={cNick:'nick',cRegion:'region',cDate:'date',cType:'type'}[id];
+      S.card[key]=this.value; save();
+    });
+  });
+
+  $('btnCard').addEventListener('click',function(){
+    buildCard().catch(function(){ toast('카드를 만들지 못했어요. 다시 시도해 주세요'); });
+  });
+
+  $('btnSave').addEventListener('click',function(){
+    if(!$('cardImg').src) return;
+    var a=document.createElement('a');
+    a.href=$('cardImg').src;
+    a.download=$('cardImg').dataset.name||'이사준비리포트.png';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    toast('이미지를 저장했어요');
+  });
+
+  $('btnShare').addEventListener('click',function(){
+    var img=$('cardImg');
+    if(!img.src) return;
+    fetch(img.src).then(function(r){ return r.blob(); }).then(function(blob){
+      var file=new File([blob],img.dataset.name||'이사준비리포트.png',{type:'image/png'});
+      if(navigator.canShare && navigator.canShare({files:[file]})){
+        return navigator.share({files:[file],text:'내 이사 준비 리포트 · 단단콩의 자취방 도구'});
+      }
+      toast('이 브라우저는 이미지 공유가 안 돼요. 저장해서 올려 주세요');
+    }).catch(function(){ toast('공유가 취소됐어요'); });
+  });
+}
+
+/* ══════════ 시작 ══════════ */
+buildTable();
+renderStages();
+renderClauses();
+renderSafety();
+renderFee();
+
+// 초기 UI 상태 맞추기
+(function initUI(){
+  document.querySelectorAll('#dealSeg button').forEach(function(b){
+    b.setAttribute('aria-pressed',b.dataset.deal===S.deal?'true':'false');
+  });
+  document.querySelectorAll('#vatSeg button').forEach(function(b){
+    b.setAttribute('aria-pressed',b.dataset.vat===S.vat?'true':'false');
+  });
+  $('grpDep').classList.toggle('hidden',S.deal==='sale');
+  $('grpRent').classList.toggle('hidden',S.deal!=='month');
+  $('grpPrice').classList.toggle('hidden',S.deal!=='sale');
+  $('depLabel').innerHTML=(S.deal==='jeonse'?'전세보증금':'보증금')+' <small>만원</small>';
+  $('cNick').value=S.card.nick||'';
+  $('cRegion').value=S.card.region||'';
+  $('cDate').value=S.card.date||'';
+  $('cType').value=S.card.type||'오피스텔';
+})();
+
+bind();
+
+var hash=location.hash.replace('#','');
+if(hash==='safe'||hash==='move'||hash==='fee') showTab(hash,false);
+
+if('serviceWorker' in navigator && location.protocol==='https:'){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>
